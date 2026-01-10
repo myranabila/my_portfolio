@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Myra Nabila</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+        <div class="shape shape4"></div>
+        <div class="shape shape5"></div>
+    </div>
+
+    <!-- Floating Navigation Dots -->
+    <nav class="floating-nav">
+        <a href="index.html" class="nav-dot" data-tooltip="Home">
+            <span></span>
+        </a>
+        <a href="about.html" class="nav-dot active" data-tooltip="About">
+            <span></span>
+        </a>
+        <a href="academics.html" class="nav-dot" data-tooltip="Academics">
+            <span></span>
+        </a>
+        <a href="projects.html" class="nav-dot" data-tooltip="Projects">
+            <span></span>
+        </a>
+        <a href="activities.html" class="nav-dot" data-tooltip="Activities">
+            <span></span>
+        </a>
+        <a href="qualities.html" class="nav-dot" data-tooltip="Qualities">
+            <span></span>
+        </a>
+        <a href="contact.html" class="nav-dot" data-tooltip="Contact">
+            <span></span>
+        </a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Section -->
+        <section id="about" class="section active">
+            <div class="container">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p class="section-subtitle">Get to know me!</p>
+
+                <div class="about-content">
+                    <div class="about-card">
+                        <div class="about-image">
+                            <div class="image-frame">
+                                <!-- Replace with your actual photo -->
+                                <img src="image/profile3.jpg" alt="Nur Amirah Nabila" class="profile-photo"
+                                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <!-- Fallback placeholder -->
+                                <div class="image-placeholder">
+                                    <i class="fas fa-user-circle"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-text">
+                            <h3 class="center-title">Me</h3>
+                            <p>I'm studying Software Development at UTeM, and what really excites me is creating
+                                technology that people actually enjoy using. I believe the best digital experiences come
+                                from blending solid technical skills with thoughtful, human-centered design.</p>
+
+                            <div class="personal-info">
+                                <div class="info-item">
+                                    <i class="fas fa-user"></i>
+                                    <div>
+                                        <strong>Full Name:</strong>
+                                        <span>Nur Amirah Nabila Binti Mohammad Nizal</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <strong>Location:</strong>
+                                        <span>Malacca, Malaysia</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <strong>Phone:</strong>
+                                        <span>+60139720203</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-birthday-cake"></i>
+                                    <div>
+                                        <strong>Date of Birth:</strong>
+                                        <span>07 July 2003</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <div>
+                                        <strong>Email:</strong>
+                                        <span>amirahnabilanizal07@gmail.com</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-university"></i>
+                                    <div>
+                                        <strong>University:</strong>
+                                        <span>Universiti Teknikal Malaysia Melaka (UTeM)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Section -->
+                    <div class="skills-section">
+                        <h3 class="center-title">Technical Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <i class="fab fa-html5"></i>
+                                    <span>HTML/CSS</span>
+                                </div>
+                                <div class="skill-range">
+                                    <div class="range-labels">
+                                        <span>01</span>
+                                        <span>02</span>
+                                        <span>03</span>
+                                        <span>04</span>
+                                        <span>05</span>
+                                    </div>
+                                    <div class="range-bar">
+                                        <div class="range-fill" data-level="3.25"></div>
+                                    </div>
+                                    <div class="range-percentage">65%</div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <i class="fab fa-js"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="skill-range">
+                                    <div class="range-labels">
+                                        <span>01</span>
+                                        <span>02</span>
+                                        <span>03</span>
+                                        <span>04</span>
+                                        <span>05</span>
+                                    </div>
+                                    <div class="range-bar">
+                                        <div class="range-fill" data-level="3.5"></div>
+                                    </div>
+                                    <div class="range-percentage">70%</div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <i class="fab fa-figma"></i>
+                                    <span>UI/UX Design</span>
+                                </div>
+                                <div class="skill-range">
+                                    <div class="range-labels">
+                                        <span>01</span>
+                                        <span>02</span>
+                                        <span>03</span>
+                                        <span>04</span>
+                                        <span>05</span>
+                                    </div>
+                                    <div class="range-bar">
+                                        <div class="range-fill" data-level="4"></div>
+                                    </div>
+                                    <div class="range-percentage">80%</div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <i class="fab fa-python"></i>
+                                    <span>Python</span>
+                                </div>
+                                <div class="skill-range">
+                                    <div class="range-labels">
+                                        <span>01</span>
+                                        <span>02</span>
+                                        <span>03</span>
+                                        <span>04</span>
+                                        <span>05</span>
+                                    </div>
+                                    <div class="range-bar">
+                                        <div class="range-fill" data-level="3.75"></div>
+                                    </div>
+                                    <div class="range-percentage">75%</div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">
+                                    <i class="fab fa-cuttlefish"></i>
+                                    <span>C++</span>
+                                </div>
+                                <div class="skill-range">
+                                    <div class="range-labels">
+                                        <span>01</span>
+                                        <span>02</span>
+                                        <span>03</span>
+                                        <span>04</span>
+                                        <span>05</span>
+                                    </div>
+                                    <div class="range-bar">
+                                        <div class="range-fill" data-level="3.5"></div>
+                                    </div>
+                                    <div class="range-percentage">70%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Software Platforms -->
+                <div class="tools-platforms-section">
+                    <h2 class="section-title">Tools & Software <span>Platforms</span></h2>
+
+                    <div class="floating-icons-platforms">
+                        <!-- Google Workspace -->
+                        <div class="floating-platform-icon" style="--delay: 0s; --float-speed: 6s;">
+                            <i class="fab fa-google"></i>
+                            <span class="platform-tooltip">Google Workspace</span>
+                        </div>
+
+                        <!-- Chrome -->
+                        <div class="floating-platform-icon" style="--delay: 0.3s; --float-speed: 7s;">
+                            <i class="fab fa-chrome"></i>
+                            <span class="platform-tooltip">Chrome</span>
+                        </div>
+
+                        <!-- Google Docs -->
+                        <div class="floating-platform-icon" style="--delay: 0.6s; --float-speed: 5.5s;">
+                            <i class="fas fa-file-alt"></i>
+                            <span class="platform-tooltip">Google Docs</span>
+                        </div>
+
+                        <!-- Google Sheets -->
+                        <div class="floating-platform-icon" style="--delay: 0.9s; --float-speed: 6.5s;">
+                            <i class="fas fa-table"></i>
+                            <span class="platform-tooltip">Google Sheets</span>
+                        </div>
+
+                        <!-- Google Drive -->
+                        <div class="floating-platform-icon" style="--delay: 1.2s; --float-speed: 7.2s;">
+                            <i class="fab fa-google-drive"></i>
+                            <span class="platform-tooltip">Google Drive</span>
+                        </div>
+
+                        <!-- Gmail -->
+                        <div class="floating-platform-icon" style="--delay: 1.5s; --float-speed: 5.8s;">
+                            <i class="fas fa-envelope"></i>
+                            <span class="platform-tooltip">Gmail</span>
+                        </div>
+
+                        <!-- Trello -->
+                        <div class="floating-platform-icon" style="--delay: 1.8s; --float-speed: 6.8s;">
+                            <i class="fab fa-trello"></i>
+                            <span class="platform-tooltip">Trello</span>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="floating-platform-icon" style="--delay: 2.1s; --float-speed: 5.2s;">
+                            <i class="fab fa-github"></i>
+                            <span class="platform-tooltip">GitHub</span>
+                        </div>
+
+                        <!-- VS Code -->
+                        <div class="floating-platform-icon" style="--delay: 2.4s; --float-speed: 6.3s;">
+                            <i class="fas fa-code"></i>
+                            <span class="platform-tooltip">Visual Studio Code</span>
+                        </div>
+
+                        <!-- Figma -->
+                        <div class="floating-platform-icon" style="--delay: 2.7s; --float-speed: 7s;">
+                            <i class="fab fa-figma"></i>
+                            <span class="platform-tooltip">Figma</span>
+                        </div>
+
+                        <!-- Canva -->
+                        <div class="floating-platform-icon" style="--delay: 3s; --float-speed: 5.5s;">
+                            <i class="fab fa-canva"></i>
+                            <span class="platform-tooltip">Canva</span>
+                        </div>
+
+                        <!-- Microsoft Office -->
+                        <div class="floating-platform-icon" style="--delay: 3.3s; --float-speed: 6.7s;">
+                            <i class="fab fa-microsoft"></i>
+                            <span class="platform-tooltip">Microsoft Office</span>
+                        </div>
+
+                        <!-- Word -->
+                        <div class="floating-platform-icon" style="--delay: 3.6s; --float-speed: 7.5s;">
+                            <i class="fas fa-file-word"></i>
+                            <span class="platform-tooltip">Microsoft Word</span>
+                        </div>
+
+                        <!-- Excel -->
+                        <div class="floating-platform-icon" style="--delay: 3.9s; --float-speed: 6s;">
+                            <i class="fas fa-file-excel"></i>
+                            <span class="platform-tooltip">Microsoft Excel</span>
+                        </div>
+
+                        <!-- PowerPoint -->
+                        <div class="floating-platform-icon" style="--delay: 4.2s; --float-speed: 5.8s;">
+                            <i class="fas fa-file-powerpoint"></i>
+                            <span class="platform-tooltip">Microsoft PowerPoint</span>
+                        </div>
+
+                        <!-- Microsoft Teams -->
+                        <div class="floating-platform-icon" style="--delay: 4.5s; --float-speed: 7.2s;">
+                            <i class="fab fa-microsoft"></i>
+                            <span class="platform-tooltip">Microsoft Teams</span>
+                        </div>
+
+                        <!-- Eclipse -->
+                        <div class="floating-platform-icon" style="--delay: 4.8s; --float-speed: 6s;">
+                            <i class="fas fa-moon"></i>
+                            <span class="platform-tooltip">Eclipse</span>
+                        </div>
+
+                        <!-- Android Studio -->
+                        <div class="floating-platform-icon" style="--delay: 5.1s; --float-speed: 7s;">
+                            <i class="fab fa-android"></i>
+                            <span class="platform-tooltip">Android Studio</span>
+                        </div>
+
+                        <!-- Outlook -->
+                        <div class="floating-platform-icon" style="--delay: 5.4s; --float-speed: 5.5s;">
+                            <i class="fas fa-envelope-open-text"></i>
+                            <span class="platform-tooltip">Outlook</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Myra <span>Nabila</span></h3>
+                    <p>Software Development Student @ UTeM</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="qualities.html">Qualities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> amirahnabilanizal07@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +60139720203</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Malacca, Malaysia</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MyraNabila. All rights reserved. | Built with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
